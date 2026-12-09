@@ -32,5 +32,6 @@ Repositório dedicado aos laboratórios, exercícios práticos e projetos desenv
    git clone https://github.com/Gustavo-noronha/Atividades_Mackenzie_C.git
 
 2.   Entre na pasta desejada e compile o arquivo .c
-   gcc main.c -o programa
-   ./programa
+   ```bash
+gcc main.c -o programa
+./programa
