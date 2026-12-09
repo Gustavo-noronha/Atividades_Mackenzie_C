@@ -12,7 +12,12 @@ Repositório dedicado aos laboratórios, exercícios práticos e projetos desenv
 - **Lab7** — Exercícios práticos.
 
 ### Projetos
-- **Sistema de Análise de Consumo de Energia** — Programa em C para leitura e análise de dados de consumo energético.
+ - **Sistema de Análise de Consumo de Energia** — Sistema em C para carregamento, organização e análise de dados de consumo energético (em kWh) de diferentes unidades institucionais.
+   - **Arquitetura:** Desenvolvido com arrays paralelos (sem uso de `structs`) com capacidade para até 1.000 registros, realizando a leitura e integração de dados a partir de arquivos externos (`leituras.txt` e `unidades.csv`).
+  - **Funcionalidades:**
+    - **Ordenação de leituras por ID:** Implementação de cinco algoritmos (*Bubble Sort*, *Insertion Sort*, *Selection Sort*, *Quick Sort* e *Merge Sort*), preservando o sincronismo entre todos os arrays paralelos.
+    - **Busca de registros:** Suporte a *Busca Linear* e *Busca Binária* por ID (com ordenação automática prévia quando necessário).
+    - **Análise de dados:** Cálculo de consumo acumulado por unidade,
 - **Trabalho_Safe_Drive** — Motor de decisão em C para um sistema **ADAS (Advanced Driver Assistance Systems)** focado no processamento de telemetria veicular.
   - **Arquitetura:** Desenvolvido exclusivamente com matrizes bidimensionais (sem uso de `structs`, alocação dinâmica, ponteiros explícitos ou variáveis globais), com separação estrita entre entrada, processamento e saída.
   - **Funcionalidades:**
